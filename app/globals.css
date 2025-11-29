@@ -1,0 +1,77 @@
+.root,
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+/* Dark theme (default) */
+:root {
+  --bg: #020617;
+  --bg-offset: #030b1e;
+  --text-primary: #f5f7ff;
+  --text-secondary: #c5cbea;
+  --text-muted: #9aa5cf;
+  --border: rgba(148, 163, 184, 0.2);
+  --border-light: rgba(255, 255, 255, 0.1);
+  --card-bg: rgba(15, 23, 42, 0.6);
+  --code-bg: rgba(15, 23, 42, 0.75);
+  --overlay: rgba(255, 255, 255, 0.05);
+  --overlay-hover: rgba(255, 255, 255, 0.1);
+}
+
+/* Light theme */
+:root.light {
+  --bg: #ffffff;
+  --bg-offset: #f8fafc;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border: rgba(15, 23, 42, 0.15);
+  --border-light: rgba(15, 23, 42, 0.08);
+  --card-bg: rgba(248, 250, 252, 0.8);
+  --code-bg: rgba(241, 245, 249, 0.9);
+  --overlay: rgba(15, 23, 42, 0.03);
+  --overlay-hover: rgba(15, 23, 42, 0.06);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-inter), 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(124, 58, 237, 0.5);
+  color: #fff;
+}
+
+/* Smooth transitions for theme changes - only on elements that use CSS variables */
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
